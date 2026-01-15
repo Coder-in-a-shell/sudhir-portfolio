@@ -7,11 +7,12 @@ import Link from "next/link";
 import clsx from "clsx";
 
 const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "Experience", href: "#experience" },
-    { name: "Projects", href: "#projects" },
-    { name: "Skills", href: "#skills" },
-    { name: "Contact", href: "#contact" },
+    { name: "About", href: "/#about" },
+    { name: "Experience", href: "/#experience" },
+    { name: "Projects", href: "/#projects" },
+    { name: "Skills", href: "/#skills" },
+    { name: "Resume", href: "/resume" },
+    { name: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
@@ -31,8 +32,8 @@ export default function Navbar() {
             className={clsx(
                 "fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-md border-b",
                 scrolled
-                    ? "bg-background/80 border-card-border py-4"
-                    : "bg-transparent border-transparent py-6"
+                    ? "bg-background/80 border-card-border py-6"
+                    : "bg-transparent border-transparent py-8"
             )}
         >
             <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
@@ -49,7 +50,7 @@ export default function Navbar() {
                         <Link
                             key={link.name}
                             href={link.href}
-                            className="text-sm font-medium text-foreground/80 hover:text-neon-cyan transition-colors"
+                            className="text-base font-medium text-foreground/80 hover:text-neon-cyan transition-colors"
                         >
                             {link.name}
                         </Link>
